@@ -1,0 +1,122 @@
+/* assets/css/download.css */
+:root {
+  --c-primary: #0ea5e9;
+  --c-muted: #64748b;
+  --c-text: #0f172a;
+  --c-border: #e5e7eb;
+  --radius: 12px;
+  --gap: 12px;
+  --container: 1160px;
+}
+
+.container { max-width: var(--container); margin: 0 auto; padding: 16px; }
+@media (max-width: 640px) { .container { padding: 12px; } }
+
+.download-page { color: var(--c-text); background: #fff; }
+
+/* —— 顶部 Hero —— */
+.hero {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  min-height: 240px;
+  display: flex; align-items: flex-end;
+}
+.mask { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.15), rgba(0,0,0,.35) 60%); }
+.hero-inner { position: relative; z-index: 1; color: #fff; padding-bottom: 20px; }
+.title { font-size: clamp(22px, 4vw, 36px); font-weight: 800; margin: 6px 0; }
+.subtitle { margin: 4px 0 8px; opacity: .95; max-width: 760px; }
+
+/* —— Section 标题 —— */
+.section { padding: 20px 0; }
+.sec-title { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.sec-title h2 { font-size: 18px; font-weight: 800; }
+
+/* —— 搜索区 —— */
+.search-bar .search-row {
+  display: grid; grid-template-columns: 1fr auto; gap: 10px;
+}
+.input {
+  width: 100%;
+  border: 1px solid var(--c-border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 14px;
+}
+
+/* —— 通用按钮 —— */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  white-space: nowrap; border-radius: 10px; padding: 10px 16px;
+  font-weight: 700; line-height: 1; text-decoration: none;
+  transition: background-color .2s ease, box-shadow .2s ease, transform .1s ease;
+  border: 1px solid transparent;
+}
+.btn:active { transform: translateY(1px); }
+.btn-primary { background: var(--c-primary); color: #fff; border-color: rgba(14,165,233,.2); }
+.btn-primary:hover { background: #0284c7; }
+.btn-md { padding: 10px 16px; font-size: 15px; border-radius: 12px; }
+
+/* —— 上图下阴影块骨架 —— */
+.card--elevated { position: relative; display: block; isolation: isolate; }
+.card-shadow {
+  position: absolute; z-index: 0; inset: 12px 10px 10px 10px;
+  background: #f6f6f6; border: 1px solid var(--c-border);
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(15,23,42,.06), 0 2px 6px rgba(15,23,42,.04);
+}
+
+/* —— DownFiles 列表 —— */
+.downfiles { display: grid; gap: 12px; }
+.down-item {
+  display: grid; grid-template-columns: 96px 1fr; gap: 12px;
+  border-radius: 16px; overflow: visible; padding: 10px;
+}
+@media (max-width: 420px) {
+  .down-item { grid-template-columns: 80px 1fr; }
+}
+
+.thumb-wrap { position: relative; z-index: 2; display: block; transform: translateY(6px); }
+.thumb {
+  width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 12px; display: block;
+}
+.thumb--placeholder {
+  display: flex; align-items: center; justify-content: center;
+  width: 100%; aspect-ratio: 1 / 1; border-radius: 12px; background: #e5f3fb; color: #0369a1;
+  border: 1px dashed #93c5fd;
+}
+.ext { font-weight: 800; font-size: 14px; }
+
+.body { position: relative; z-index: 2; padding: 12px 8px 12px 4px; }
+.h3 { font-size: 15px; font-weight: 800; line-height: 1.35; }
+.name { margin: 4px 0 6px; }
+.desc { font-size: 13px; color: #475569; line-height: 1.65; }
+
+.meta-row {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 8px;
+}
+.filesize { font-size: 13px; color: #0f172a; font-weight: 700; }
+.btn-download { min-width: 120px; }
+
+/* —— 折叠/展开 —— */
+.collapse-row { display: flex; justify-content: center; margin-top: 8px; }
+.collapse-btn {
+  display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--c-border);
+  border-radius: 999px; padding: 8px 14px; background: #fff; color: #0f172a; font-weight: 700;
+}
+.collapse-btn:hover { background: #f8fafc; }
+.chev { transition: transform .15s ease; }
+.chev.open { transform: rotate(180deg); }
+
+/* —— 固定浅灰说明区 —— */
+.speakup { background: #f5f5f5; padding: 24px 0 28px; margin-top: 12px; }
+.speakup-inner { display: grid; grid-template-columns: 1fr 160px; gap: 16px; align-items: center; }
+@media (max-width: 640px) { .speakup-inner { grid-template-columns: 1fr; } }
+.list { margin: 8px 0 0 18px; color: #334155; line-height: 1.7; }
+.list a { color: #0369a1; text-decoration: underline; }
+.qrcode { justify-self: end; }
+.qrcode img { width: 160px; height: 160px; object-fit: cover; border-radius: 12px; border: 1px solid #e2e8f0; background: #fff; }
+
+/* —— 常规状态 —— */
+.state { color: #666; padding: 12px 0; }
+.err { color: #b91c1c; }

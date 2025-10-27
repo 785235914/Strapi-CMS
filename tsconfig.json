@@ -1,0 +1,18 @@
+// // ./tsconfig.json
+// {
+//   "extends": "./.nuxt/tsconfig.json",
+//   "compilerOptions": {
+//     // 可按需添加自定义选项，但不要覆盖 paths / module / target 等关键项
+//   }
+// }
+
+{
+  "extends": "./.nuxt/tsconfig.json",
+  "include": [
+    ".nuxt/nuxt.d.ts",
+    ".nuxt/imports.d.ts",
+    "**/*.tsx",
+    "**/*.vue"
+  ],
+  "compilerOptions": {}
+}

@@ -1,0 +1,25 @@
+{
+  "name": "my-nuxt-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "preview": "nuxt preview",
+    "generate": "nuxt generate"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.7.2",
+    "nuxt": "^4.1.3",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@nuxtjs/strapi": "^2.1.1",
+    "vue-router": "^4.5.1"
+  }
+}
