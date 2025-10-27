@@ -1,0 +1,30 @@
+{
+  "name": "nuxt-strapi-preview",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "preview": "nuxt preview",
+    "generate": "nuxt generate",
+    "typecheck": "nuxt typecheck",
+    "prepare": "nuxt prepare"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@nuxtjs/markdownit": "^2.0.0",
+    "@nuxtjs/strapi": "^2.1.1",
+    "nuxt-strapi-blocks-renderer": "^1.1.1",
+    "qs": "^6.14.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.7.2",
+    "nuxt": "^4.1.3",
+    "typescript": "^5.9.3",
+    "vue-tsc": "^3.1.1"
+  }
+}
